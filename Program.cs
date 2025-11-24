@@ -76,6 +76,6 @@ class Program
 
         Console.WriteLine("点数: " + score);
         Console.WriteLine(evaluation);
-        // テスト用の変更
+        
     }
 }
