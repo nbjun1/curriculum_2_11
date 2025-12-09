@@ -59,7 +59,7 @@ class Program
         Console.Write("④");
         var loginId = Console.ReadLine();
         var passWord = Console.ReadLine();
-        if (loginId == "admin" && passWord == "password123")
+        if (loginId == "admin" || passWord == "password123")
         {
             Console.WriteLine("ログイン成功");
         }
